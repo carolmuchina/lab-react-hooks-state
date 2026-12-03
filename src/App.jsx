@@ -9,7 +9,7 @@ const App = () => {
   const addToCart = (product) => {
     setCartItems(prevItems => [...prevItems, product])
   }
-  const [selectedCategory, setSelectedCategory] =useState('ALL')
+  const [selectedCategory, setSelectedCategory] =useState('all')
 
   return (
     <div>
