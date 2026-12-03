@@ -15,12 +15,17 @@ const ProductList = ({onAddToCart, selectedCategory}) => {
   return (
     <div>
       <h2>Available Products</h2>
-      {filteredproducts.map((product) => (
+      {filteredproducts.length === 0 ? (
+        <p>No products available</p>
+      ) : (
+        filteredproducts.map((product) => (
         <ProductCard
          key={product.id} 
          product={product}
-         onAddToCart={onAddToCart} />
-      ))}
+         onAddToCart={onAddToCart} 
+         />
+      ))
+    )}
     </div>
   )
 }
